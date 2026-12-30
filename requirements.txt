@@ -1,0 +1,12 @@
+lightgbm
+matplotlib
+nepali-datetime
+numpy
+pandas
+requests
+scipy
+scikit-learn
+shap
+yfinance
+
+
